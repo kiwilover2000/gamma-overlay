@@ -23,7 +23,7 @@ Go to the [Releases](../../releases) page and download `gammaOverlay.exe`.
 
 This project uses [PySide6](https://doc.qt.io/qtforpython-6/), which is available under the LGPL.
 
-
+Made with AI
 
 
 <3
